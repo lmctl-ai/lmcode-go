@@ -2,6 +2,14 @@
 
 lmcode-go is the Go runtime for lmscript `_lmcode_` bytecode: loader, verifier, stack VM and typed host registry in package `lmcode` (Go 1.26+, standard library only, no third-party dependencies).
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmcode-go
+depends_on: lmctl-ai/lmcode, lmctl-ai/lmcode-cpp
+# 16 dependents declare depends_on themselves (not listed)
+```
+
 ## Start here
 
 - Read [durable-memory/index.md](durable-memory/index.md) first; it is the durable project memory (purpose, decisions, build/test, gotchas, status).
